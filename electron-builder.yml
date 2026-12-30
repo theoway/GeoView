@@ -1,0 +1,24 @@
+appId: com.geoview.app
+productName: GeoView
+directories:
+  output: dist
+files:
+  - out/**
+  - package.json
+win:
+  target:
+    - target: nsis
+      arch: x64
+  icon: build/icon.ico
+  artifactName: GeoView-Setup-${version}.${ext}
+nsis:
+  include: build/installer.nsh
+  # Installs for the current user, so Windows never asks for administrator rights.
+  oneClick: true
+  perMachine: false
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  # Saved maps stay on the PC when the app is removed or updated.
+  deleteAppDataOnUninstall: false
+# Without an address the app never looks for updates. The GitHub build fills it in (windows-build.yml).
+publish: null

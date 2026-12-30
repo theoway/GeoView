@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build output (build/ holds the icon and installer sources, so it is not ignored)
+out/
+dist/
+*.tsbuildinfo
+
+# Written by the scripts: npm run sample, scripts/smoke.mjs
+samples/
+smoke/
+
+# Logs and local settings
+*.log
+.env
+.env.*
+!.env.example
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
